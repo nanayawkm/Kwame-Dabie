@@ -8,7 +8,7 @@ import Opener from "@/components/site/opener"
 export const metadata: Metadata = {
   title: "Press",
   description:
-    "Press kit for Dabie Bomaye (formerly Kwame Dabie): the artist EPK and the tape EPK, short bio, quick facts, press photos and booking contact.",
+    "Press kit for Dabie Bomaye: the artist EPK and the tape EPK, short bio, quick facts, press photos and booking contact.",
   alternates: { canonical: "/press" },
 }
 
@@ -65,10 +65,10 @@ export default function PressPage() {
             </div>
             <p className="bio-t" id="bioText">{PRESS_BIO}</p>
             <dl className="spec">
-              <dt className="lbl">Artist</dt><dd>Dabie Bomaye (formerly Kwame Dabie)</dd>
+              <dt className="lbl">Artist</dt><dd>Dabie Bomaye</dd>
               <dt className="lbl">From</dt><dd>Tema, Ghana</dd>
               <dt className="lbl">The name</dt>
-              <dd className="spec-text">From the 1974 “Ali, bomaye” chant. To Dabie it means aggression, being out there, the traits of Ali.</dd>
+              <dd className="spec-text">“Bomaye” means “Kill him” — a declaration of dominance, fearlessness and the will to conquer whatever stands in the way. It’s a war cry.</dd>
               <dt className="lbl">Project</dt><dd>Dabie Bomaye, 10-track tape</dd>
               <dt className="lbl">Release</dt><dd>12 Nov 2026</dd>
               <dt className="lbl">Singles</dt><dd>Roadman 2 (ft AraTheJay) · Addict</dd>
@@ -96,7 +96,6 @@ export default function PressPage() {
         <Opener className="opener--sub" hClass="sub-h" credit="Contact">Press &amp; booking</Opener>
         <div className="press-contact">
           <div className="press-mail"><span id="pressMail">{EMAIL}</span><CopyButton text={EMAIL} label="Copy email" className="copy-l" selectId="pressMail" what="press_email" /></div>
-          <p>Interviews, features, radio, shows and bookings. Journalists can request the private pre-release stream of the tape by email.</p>
         </div>
       </div>
     </section>

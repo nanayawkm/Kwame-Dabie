@@ -175,4 +175,4 @@ export const FOLLOW = [
 ] as const
 
 export const PRESS_BIO =
-  "Dabie Bomaye, formerly known as Kwame Dabie, is a hip hop artist from Tema, Ghana. His self-titled tape, DABIE BOMAYE, came out on 12 November 2026: ten tracks about one thing, the fight. It features Funky319 from Côte d'Ivoire and AraTheJay and Nsogbu Malaika from Tema, with production led by JoeyOnTheTrack. Lead singles: Roadman 2 (ft AraTheJay) and Addict."
+  "Dabie Bomaye is a hip hop artist from Tema, Ghana. His self-titled tape, DABIE BOMAYE, came out on 12 November 2026: ten tracks about one thing, the fight. It features Funky319 from Côte d'Ivoire and AraTheJay and Nsogbu Malaika from Tema, with production led by JoeyOnTheTrack. Lead singles: Roadman 2 (ft AraTheJay) and Addict."
